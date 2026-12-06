@@ -6,6 +6,20 @@ function Blog() {
     return (
         <div class="body article_list">
             <h2 class="page_heading">Blog Posts</h2>
+            <Link to="/blog/Optimizing-Money-Memory-and-Life">
+                <div className="article-box">
+                    <div className="article-box-head">
+                        <h3 className="article-title">Optimizing Money, Memory, and Life</h3>
+                        <h4 className="date-and-read-time">December 5th, 2026 | 9 minute read</h4>
+                    </div>
+                    <p className="article-preview">
+                        "My wealth has come from a combination of living in America, some lucky genes, and compound
+                        interest." Of those three, only the last one is something I can choose. Every dollar I invest
+                        in an S&amp;P 500 index fund instead of spending could grow to about $6.70 in 20 years, or
+                        $10.80 in 25, based on the index's historical average return.
+                    </p>
+                </div>
+            </Link>
             <Link to="/blog/Irrational-Dreams-Come-True">
                 <div className="article-box">
                     <div className="article-box-head">
